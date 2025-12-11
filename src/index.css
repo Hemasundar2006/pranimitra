@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --color-green-700: #15803d;
+  /* Add other custom theme values here if needed, or rely on defaults */
+}
+
+/* Custom styles */
+body {
+  font-family: var(--font-sans);
+  background-color: #fafaf9;
+  /* stone-50 */
+  color: #1c1917;
+  /* stone-900 */
+}
